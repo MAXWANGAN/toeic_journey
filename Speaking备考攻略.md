@@ -6,3 +6,9 @@
 5. 只有part4的题靠听的，其他都有字幕。
 6. 第10题，真实环境，会说两次，然后考生再答。
 7. 关掉xgate，连接guest网络。
+
+
+https://08721753652765888357.googlegroups.com/attach/c79b6d04a9491834/PW_Training_Manual.pdf?part=0.1&vt=AF4Y-qXbfahrCdZDpkJb5kEs1zN8YOqhN4emTyzZuKcTN21N3SZY0ikQm6owluJSANIG52eTr3C5V1ET0s_0wG9E4hOPCjHr1OwsD5jYy1Mnv0ii-XVT4c1VLp4JFGRefjWsb7N0aFvF
+
+[https://www.blcup.com](https://www.blcup.com/ResDown/index/9706)
+
